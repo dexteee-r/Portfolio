@@ -18,7 +18,7 @@
     "check": "npm run typecheck && npm run lint && npm run test && npm run test:e2e"
   },
   "dependencies": {
-    "@sveltia/cms": "0.221.1",
+    "@sveltia/cms": "5.28.1",
     "animejs": "4.5.0",
     "image-size": "2.0.4",
     "mdast-util-from-markdown": "2.0.3",
